@@ -1,4 +1,4 @@
-# Hi, I'm Lokman 👋
+# Hi, I'm Issa Loquman Ben Yacoub 👋
 
 I'm a Computer Science student at the University of South Florida, graduating in May 2028. I enjoy learning by building things and figuring out how software, intelligent systems, and robots work together.
 
@@ -19,6 +19,6 @@ Summer 2027 internships in the US, with a focus on Software Engineering and an i
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/lokman-ben-yacoub-489b502ab/)
+[LinkedIn](https://www.linkedin.com/in/issa-loquman-ben-yacoub-489b502ab/)
 
 [Email](mailto:lokmanbenyacoub@gmail.com)
