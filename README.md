@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Lokman 👋
 
-<!--
-**Lokman18-prog/Lokman18-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of South Florida, graduating in May 2028. I enjoy learning by building things and figuring out how software, intelligent systems, and robots work together.
 
-Here are some ideas to get you started:
+## Interests
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineering
+- Artificial Intelligence
+- Robotics
+
+## Featured Projects
+
+- [Autonomous Mobile Robot](https://github.com/Lokman18-prog/Autonomous-Mobile-Robot) — Python coursework on differential-drive control, navigation, and landmark-based localization.
+- [Keystroke Dynamics Authentication](https://github.com/Lokman18-prog/Keystroke-Dynamics-Authentication) — A team project exploring behavioral authentication from typing patterns with Python and scikit-learn.
+
+## Currently Looking For
+
+Summer 2027 internships in the US, with a focus on Software Engineering and an interest in AI and Robotics.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/lokman-ben-yacoub-489b502ab/)
