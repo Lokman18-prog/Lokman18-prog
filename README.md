@@ -20,3 +20,5 @@ Summer 2027 internships in the US, with a focus on Software Engineering and an i
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/lokman-ben-yacoub-489b502ab/)
+
+[Email](mailto:lokmanbenyacoub@gmail.com)
